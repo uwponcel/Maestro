@@ -81,7 +81,16 @@
       "instrument": "Bass",
       "durationMs": 17611,
       "createdAt": "2026-12-09T14:18:06.428Z"
+    },
+    {
+      "id": "2e3d76ed-a1e3-40ba-8231-c6f2f83c3288",
+      "name": "Dearly Beloved (ChainofMemories Ver)(RH Only)(WIP)",
+      "artist": "Yoko Shimomura",
+      "transcriber": "RevoantVagabond",
+      "instrument": "Piano",
+      "durationMs": 32750,
+      "createdAt": "2026-12-13T19:26:41.644Z"
     }
   ],
-  "lastUpdated": "2026-12-09T14:18:06.428Z"
+  "lastUpdated": "2026-12-13T19:26:41.644Z"
 }
